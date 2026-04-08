@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accfin Associates | Madhavaram Chennai</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #f8f9fa; color: #333; line-height: 1.6; }
+        
+        header { 
+            background: #1a2a6c; 
+            color: white; 
+            padding: 50px 20px; 
+            text-align: center; 
+            border-bottom: 8px solid #fdbb2d; 
+        }
+
+        .container { width: 95%; max-width: 1150px; margin: 40px auto; }
+        
+        .services-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+            gap: 30px; 
+            margin-bottom: 60px;
+        }
+
+        .card { 
+            background: white; 
+            border-radius: 15px; 
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05); 
+            transition: 0.3s;
+            border-bottom: 5px solid #1a2a6c;
+        }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 15px 35px rgba(0,0,0,0.12); }
+        
+        /* Image Styling */
+        .card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content { padding: 25px; }
+        .card h3 { color: #b21f1f; margin-bottom: 15px; font-size: 1.5rem; }
+        .card ul { list-style: none; padding: 0; }
+        .card ul li { margin-bottom: 10px; padding-left: 25px; position: relative; font-size: 1rem; }
+        .card ul li::before { content: "✔"; position: absolute; left: 0; color: #1a2a6c; font-weight: bold; }
+
+        .contact-box { 
+            background: white; 
+            padding: 40px; 
+            border-radius: 20px; 
+            max-width: 600px; 
+            margin: 0 auto 80px auto; 
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1); 
+            text-align: center;
+        }
+        
+        input { width: 100%; padding: 16px; margin: 12px 0; border: 1px solid #ddd; border-radius: 12px; font-size: 16px; }
+        button { 
+            background: #1a2a6c; 
+            color: white; 
+            padding: 18px; 
+            border: none; 
+            width: 100%; 
+            cursor: pointer; 
+            font-size: 19px; 
+            font-weight: bold; 
+            border-radius: 12px; 
+            transition: 0.3s; 
+        }
+        button:hover { background: #b21f1f; }
+        
+        #thanks { display:none; background: #e8f5e9; color: #1b5e20; padding: 20px; border-radius: 10px; margin-top: 20px; font-weight: bold; }
+        
+        footer { background: #1a2a6c; color: white; text-align: center; padding: 60px 20px; }
+        .phone { font-size: 1.8rem; color: #fdbb2d; text-decoration: none; font-weight: bold; display: block; margin: 15px 0; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ACCFIN ASSOCIATES</h1>
+    <p>Premium Accounting & Statutory Compliance Services</p>
+</header>
+
+<div class="container">
+    <div class="services-grid">
+        <!-- Card 1: Accounting -->
+        <div class="card">
+            <img src="https://images.pexels.com/photos/6863252/pexels-photo-6863252.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img" alt="Accounting & GST">
+            <div class="card-content">
+                <h3>Accounts & Tax</h3>
+                <ul>
+                    <li>GST Registration & Filing</li>
+                    <li>Income Tax (IT) Returns</li>
+                    <li>Bookkeeping & Auditing</li>
+                    <li>TDS Compliance</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Card 2: Compliance -->
+        <div class="card">
+            <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img" alt="ESI & PF Compliance">
+            <div class="card-content">
+                <h3>ESI & PF Services</h3>
+                <ul>
+                    <li>EPF & ESI Registration</li>
+                    <li>Monthly Challan Filing</li>
+                    <li>Professional Tax (TN)</li>
+                    <li>Payroll Management</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Card 3: Registrations -->
+        <div class="card">
+            <img src="https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img" alt="Business Registration">
+            <div class="card-content">
+                <h3>Business Setup</h3>
+                <ul>
+                    <li>Udyam (MSME) License</li>
+                    <li>FSSAI Food License</li>
+                    <li>Shop & Establishment</li>
+                    <li>PAN & TAN Registration</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact-box">
+        <h2>Expert Callback</h2>
+        <p style="color: #666; margin-bottom: 20px;">Register your business with Accfin today.</p>
+        <form action="https://api.web3forms.com/submit" method="POST" id="form">
+            <input type="hidden" name="access_key" value="d4ed15cd-90da-4f1b-ba43-9fc53ea9bfd6">
+            <input type="text" name="name" placeholder="Contact Person / Company" required>
+            <input type="tel" name="phone" placeholder="10-Digit Phone Number" required pattern="[0-9]{10}">
+            <button type="submit">Contact Us</button>
+        </form>
+        <div id="thanks">Details Received! We will call you within 48 hours.</div>
+    </div>
+</div>
+
+<footer>
+    <p>Accfin Associates | Madhavaram, Chennai</p>
+    <a href="tel:9677188584" class="phone">Uma Senthil: 9677188584</a>
+    <p style="opacity: 0.6; font-size: 0.9rem;">&copy; 2026 | Developed by S. Shiva Karthick</p>
+</footer>
+
+<script>
+    document.getElementById('form').onsubmit = function() {
+        document.getElementById('thanks').style.display = 'block';
+    };
+</script>
+
+</body>
+</html>
